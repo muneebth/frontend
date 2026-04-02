@@ -209,6 +209,38 @@ body {
   overflow: hidden;
 }
 
+/* ─── Due date badge ─── */
+.card-due {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 20px;
+  letter-spacing: 0.02em;
+}
+
+.card-due-icon {
+  font-size: 11px;
+}
+
+.card-due--overdue {
+  background: #fde8e8;
+  color: #c0392b;
+}
+
+.card-due--today {
+  background: #fff4d6;
+  color: #b37a00;
+}
+
+.card-due--upcoming {
+  background: #eef2f7;
+  color: var(--gray-text);
+}
+
 .card-delete {
   position: absolute;
   top: 8px;

@@ -3,18 +3,19 @@
 import { useState } from "react";
 
 type Props = {
-  onSubmit: (title: string, details: string) => void;
+  onSubmit: (title: string, details: string, dueDate: string) => void;
   onClose: () => void;
 };
 
 export default function AddCardModal({ onSubmit, onClose }: Props) {
   const [title, setTitle] = useState("");
   const [details, setDetails] = useState("");
+  const [dueDate, setDueDate] = useState("");
 
   function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
     if (!title.trim()) return;
-    onSubmit(title.trim(), details.trim());
+    onSubmit(title.trim(), details.trim(), dueDate);
     onClose();
   }
 
@@ -45,6 +46,15 @@ export default function AddCardModal({ onSubmit, onClose }: Props) {
               value={details}
               onChange={(e) => setDetails(e.target.value)}
               placeholder="Optional details..."
+            />
+          </div>
+          <div className="modal-field">
+            <label htmlFor="card-due-date">Completion Date</label>
+            <input
+              id="card-due-date"
+              type="date"
+              value={dueDate}
+              onChange={(e) => setDueDate(e.target.value)}
             />
           </div>
           <div className="modal-actions">

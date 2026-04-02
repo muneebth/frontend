@@ -2,6 +2,7 @@ export type Card = {
   id: string;
   title: string;
   details: string;
+  dueDate?: string; // ISO date string YYYY-MM-DD
 };
 
 export type Column = {

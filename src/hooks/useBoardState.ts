@@ -13,11 +13,17 @@ export function useBoardState() {
     })),
   }));
 
-  function addCard(columnId: string, title: string, details: string) {
+  function addCard(columnId: string, title: string, details: string, dueDate = "") {
     setBoard((prev) => ({
       columns: prev.columns.map((col) =>
         col.id === columnId
-          ? { ...col, cards: [...col.cards, { id: uuidv4(), title, details }] }
+          ? {
+              ...col,
+              cards: [
+                ...col.cards,
+                { id: uuidv4(), title, details, ...(dueDate ? { dueDate } : {}) },
+              ],
+            }
           : col
       ),
     }));

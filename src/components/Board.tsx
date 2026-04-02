@@ -10,7 +10,7 @@ import StrictModeDroppable from "./StrictModeDroppable";
 type Props = {
   board: BoardType;
   onMoveCard: (srcColId: string, srcIdx: number, dstColId: string, dstIdx: number) => void;
-  onAddCard: (columnId: string, title: string, details: string) => void;
+  onAddCard: (columnId: string, title: string, details: string, dueDate: string) => void;
   onDeleteCard: (columnId: string, cardId: string) => void;
   onRenameColumn: (columnId: string, newName: string) => void;
 };
@@ -62,7 +62,7 @@ export default function Board({
 
       {addingToColumnId && (
         <AddCardModal
-          onSubmit={(title, details) => onAddCard(addingToColumnId, title, details)}
+          onSubmit={(title, details, dueDate) => onAddCard(addingToColumnId, title, details, dueDate)}
           onClose={() => setAddingToColumnId(null)}
         />
       )}

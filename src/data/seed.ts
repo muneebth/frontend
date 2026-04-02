@@ -11,11 +11,13 @@ export const seedBoard: Board = {
           id: uuidv4(),
           title: "User research interviews",
           details: "Conduct 5 user interviews to validate the onboarding flow assumptions.",
+          dueDate: "2026-04-10",
         },
         {
           id: uuidv4(),
           title: "Competitor analysis",
           details: "Analyse 3 competing products and document key differentiators.",
+          dueDate: "2026-04-14",
         },
         {
           id: uuidv4(),
@@ -32,6 +34,7 @@ export const seedBoard: Board = {
           id: uuidv4(),
           title: "Design system tokens",
           details: "Set up colour, spacing, and typography tokens in Figma and CSS.",
+          dueDate: "2026-04-08",
         },
         {
           id: uuidv4(),
@@ -48,11 +51,13 @@ export const seedBoard: Board = {
           id: uuidv4(),
           title: "Kanban board UI",
           details: "Build drag-and-drop board with 5 columns and card management.",
+          dueDate: "2026-04-03",
         },
         {
           id: uuidv4(),
           title: "Authentication flow",
           details: "Implement sign-up, login, and session persistence with Supabase.",
+          dueDate: "2026-04-07",
         },
       ],
     },
@@ -64,6 +69,7 @@ export const seedBoard: Board = {
           id: uuidv4(),
           title: "Dashboard analytics",
           details: "PR open for review — charts showing weekly active users.",
+          dueDate: "2026-04-04",
         },
         {
           id: uuidv4(),
@@ -80,11 +86,13 @@ export const seedBoard: Board = {
           id: uuidv4(),
           title: "Project scaffolding",
           details: "Next.js app created with TypeScript, ESLint, and directory structure.",
+          dueDate: "2026-04-01",
         },
         {
           id: uuidv4(),
           title: "Requirements doc",
           details: "Business and technical requirements approved by stakeholders.",
+          dueDate: "2026-03-31",
         },
       ],
     },
